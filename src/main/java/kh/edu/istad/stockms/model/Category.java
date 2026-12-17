@@ -24,6 +24,10 @@ public class Category {
     @Column(length = 255)
     private String icon;
 
+    @ManyToOne
+    @JoinColumn(name = "parents_id")
+    private Category parentCategory;
+
     @OneToMany(mappedBy = "category")
     private List<Product> products;
 }

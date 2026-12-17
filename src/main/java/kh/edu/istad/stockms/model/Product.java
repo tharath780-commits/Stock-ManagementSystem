@@ -3,6 +3,7 @@ package kh.edu.istad.stockms.model;
 import jakarta.persistence.*;
 import lombok.*;
 
+import java.math.BigDecimal;
 import java.util.UUID;
 
 @Getter
@@ -20,11 +21,22 @@ public class Product {
     @Column(length = 100, nullable = false)
     private String name;
 
-    @Column(nullable = false)
-    private Double price;
+
 
     @Column(columnDefinition = "TEXT")
     private String description;
+
+    @Column(nullable = false)
+    private Double priceUnit;
+    @Column(nullable = false)
+    private BigDecimal priceOut;
+
+    @Column(nullable = false)
+    private Boolean isAvailable;
+
+    private Integer alertQuantity;
+
+    private String unitOfMeasure;
 
     @ManyToOne
     @JoinColumn(name = "user_id")
@@ -34,8 +46,8 @@ public class Product {
     @JoinColumn(name = "category_id")
     private Category category;
 
-
-
-
+    @ManyToOne
+    @JoinColumn(name = "supplier_id")
+    private Supplier supplier;
 
 }

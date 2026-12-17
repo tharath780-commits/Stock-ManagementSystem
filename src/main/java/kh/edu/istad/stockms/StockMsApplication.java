@@ -8,10 +8,10 @@ import static org.springframework.data.web.config.EnableSpringDataWebSupport.Pag
 
 @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO)
 @SpringBootApplication
-public class stockms {
+public class StockMsApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(stockms.class, args);
+        SpringApplication.run(StockMsApplication.class, args);
     }
 
 }

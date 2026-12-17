@@ -1,0 +1,38 @@
+package kh.edu.istad.stockms.model;
+
+import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+import java.time.Instant;
+import java.util.UUID;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@Entity
+@Table(name = "stock_trancsactions")
+public class StockTransaction {
+    @Id
+    @GeneratedValue(strategy = GenerationType.UUID)
+    private UUID id;
+
+    @Column(nullable = false)
+    private Integer quantity;
+
+    @Column(nullable = false)
+    private Instant createdAt;
+    private Instant updatedAt;
+    @Enumerated(EnumType.STRING)
+    @Column(length = 10, nullable = false)
+    private StockTransactionType type;
+
+    @Column(length = 200)
+    private String note;
+
+    @ManyToOne
+    private Product product;
+    @ManyToOne
+    private Warehouse warehouse;
+}
