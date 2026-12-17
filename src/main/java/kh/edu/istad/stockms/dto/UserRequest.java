@@ -1,4 +1,4 @@
-package kh.edu.istad.m2testapi.dto;
+package kh.edu.istad.stockms.dto;
 
 public record UserRequest(
         String name,

@@ -1,4 +1,4 @@
-package kh.edu.istad.m2testapi;
+package kh.edu.istad.stockms;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -8,10 +8,10 @@ import static org.springframework.data.web.config.EnableSpringDataWebSupport.Pag
 
 @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO)
 @SpringBootApplication
-public class M2TestapiApplication {
+public class stockms {
 
     public static void main(String[] args) {
-        SpringApplication.run(M2TestapiApplication.class, args);
+        SpringApplication.run(stockms.class, args);
     }
 
 }

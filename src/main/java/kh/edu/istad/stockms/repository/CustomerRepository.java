@@ -1,7 +1,6 @@
-package kh.edu.istad.m2testapi.repository;
+package kh.edu.istad.stockms.repository;
 
-import kh.edu.istad.m2testapi.model.Customer;
-import org.hibernate.sql.ast.tree.expression.JdbcParameter;
+import kh.edu.istad.stockms.model.Customer;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.UUID;

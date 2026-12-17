@@ -1,9 +1,9 @@
-package kh.edu.istad.m2testapi.service.impl;
-import kh.edu.istad.m2testapi.dto.UserResponse;
-import kh.edu.istad.m2testapi.mapper.UserMapper;
-import kh.edu.istad.m2testapi.model.User;
-import kh.edu.istad.m2testapi.repository.UserRepository;
-import kh.edu.istad.m2testapi.service.UserService;
+package kh.edu.istad.stockms.service.impl;
+import kh.edu.istad.stockms.dto.UserResponse;
+import kh.edu.istad.stockms.mapper.UserMapper;
+import kh.edu.istad.stockms.model.User;
+import kh.edu.istad.stockms.repository.UserRepository;
+import kh.edu.istad.stockms.service.UserService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;

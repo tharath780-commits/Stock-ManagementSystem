@@ -1,10 +1,10 @@
-package kh.edu.istad.m2testapi;
+package kh.edu.istad.stockms;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class M2TestapiApplicationTests {
+class stockmsTests {
 
     @Test
     void contextLoads() {

@@ -1,4 +1,4 @@
-package kh.edu.istad.m2testapi.model;
+package kh.edu.istad.stockms.model;
 
 import jakarta.persistence.*;
 import lombok.*;

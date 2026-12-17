@@ -1,9 +1,9 @@
-package kh.edu.istad.m2testapi.controller;
+package kh.edu.istad.stockms.controller;
 
-import kh.edu.istad.m2testapi.dto.UserResponse;
-import kh.edu.istad.m2testapi.model.User;
+import kh.edu.istad.stockms.dto.UserResponse;
+import kh.edu.istad.stockms.model.User;
 //import kh.edu.istad.m2testapi.repository.UserRepository;
-import kh.edu.istad.m2testapi.service.UserService;
+import kh.edu.istad.stockms.service.UserService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.data.domain.Page;

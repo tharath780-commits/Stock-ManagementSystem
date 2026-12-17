@@ -1,9 +1,8 @@
-package kh.edu.istad.m2testapi.init;
+package kh.edu.istad.stockms.init;
 
-import ch.qos.logback.classic.Logger;
 import jakarta.annotation.PostConstruct;
-import kh.edu.istad.m2testapi.model.User;
-import kh.edu.istad.m2testapi.repository.UserRepository;
+import kh.edu.istad.stockms.model.User;
+import kh.edu.istad.stockms.repository.UserRepository;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Component;
 

@@ -1,8 +1,8 @@
-package kh.edu.istad.m2testapi.mapper;
+package kh.edu.istad.stockms.mapper;
 
 
-import kh.edu.istad.m2testapi.dto.UserResponse;
-import kh.edu.istad.m2testapi.model.User;
+import kh.edu.istad.stockms.dto.UserResponse;
+import kh.edu.istad.stockms.model.User;
 import org.mapstruct.Mapper;
 
 @Mapper(componentModel = "spring")

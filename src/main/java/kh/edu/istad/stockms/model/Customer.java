@@ -1,4 +1,4 @@
-package kh.edu.istad.m2testapi.model;
+package kh.edu.istad.stockms.model;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -7,7 +7,6 @@ import jakarta.persistence.Table;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
-import org.springframework.stereotype.Component;
 
 import java.util.UUID;
 
